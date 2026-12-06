@@ -1,0 +1,18 @@
+/target/
+/dist/
+/.tools/
+/.m2/
+/data/
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.log
+.env
+.idea/
+.vscode/
+*.iml
+
+# Local desktop shortcuts and assistant-only design profile
+*.lnk
+.ux-profile.md

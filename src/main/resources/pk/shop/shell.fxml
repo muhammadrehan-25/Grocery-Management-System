@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="pk.shop.presentation.StockController" styleClass="app">
+  <left><VBox fx:id="sidebar" prefWidth="208" spacing="6" styleClass="sidebar">
+    <VBox spacing="5" styleClass="brand"><Label text="Grocery Shop" styleClass="brand-title"/></VBox>
+    <Button fx:id="dashboardNav" text="Dashboard" maxWidth="Infinity" styleClass="nav-button"/>
+    <Button fx:id="billingNav" text="Billing" maxWidth="Infinity" styleClass="nav-button"/>
+    <Button fx:id="stockNav" text="Stock" maxWidth="Infinity" styleClass="nav-button,nav-active" onAction="#showStock"/>
+    <Button fx:id="purchasesNav" text="Purchases" maxWidth="Infinity" styleClass="nav-button"/>
+    <Button fx:id="customersNav" text="Customers" maxWidth="Infinity" styleClass="nav-button"/>
+    <Button fx:id="suppliersNav" text="Suppliers" maxWidth="Infinity" styleClass="nav-button"/>
+    <Button fx:id="accountsNav" text="Accounts" maxWidth="Infinity" styleClass="nav-button"/>
+    <Button fx:id="reportsNav" text="Reports" maxWidth="Infinity" styleClass="nav-button"/>
+    <Pane VBox.vgrow="ALWAYS"/>
+    <Label text="Local workspace" styleClass="sidebar-footer"/>
+  </VBox></left>
+  <center><BorderPane>
+    <top><HBox alignment="CENTER_LEFT" spacing="14" styleClass="topbar">
+      <Label fx:id="pageTitle" text="Stock" styleClass="page-title"/>
+      <HBox alignment="CENTER" spacing="6" styleClass="live-pill">
+        <Region styleClass="live-dot"/>
+        <Label text="COUNTER LIVE" styleClass="live-text"/>
+      </HBox>
+      <Pane HBox.hgrow="ALWAYS"/>
+      <Label fx:id="clockLabel" text="" styleClass="clock-label"/>
+      <Label fx:id="busyLabel" text="Loading stock…" styleClass="muted"/>
+      <Button fx:id="notificationsButton" text="Notifications" onAction="#showNotifications"/>
+    </HBox></top>
+    <center><StackPane fx:id="workspace" styleClass="workspace"/></center>
+    <bottom><HBox styleClass="statusbar" spacing="12"><Label fx:id="statusLabel" text="Opening workspace…"/><Pane HBox.hgrow="ALWAYS"/><Label fx:id="recordCount" styleClass="muted"/></HBox></bottom>
+  </BorderPane></center>
+</BorderPane>

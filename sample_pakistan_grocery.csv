@@ -1,0 +1,27 @@
+Name,Barcode,Category,Unit,CostPrice,SalePrice,OpeningStock,MinStock
+Dalda Cooking Oil 1L Pouch,896400010001,Cooking Oil,PIECE,520.00,560.00,50,10
+Dalda Banaspati Ghee 1kg,896400010002,Cooking Oil,PIECE,510.00,550.00,40,8
+Mezan Canola Oil 1L,896400010003,Cooking Oil,PIECE,500.00,540.00,35,5
+Tapal Danedar Tea 430g,896400020001,Tea & Coffee,PIECE,680.00,720.00,60,12
+Lipton Yellow Label 380g,896400020002,Tea & Coffee,PIECE,650.00,690.00,45,10
+Everyday Milk Powder 375g,896400020003,Dairy,PIECE,480.00,520.00,30,6
+Nestle MilkPak 1 Litre,896400080001,Dairy,PIECE,270.00,290.00,100,20
+Olpers Milk 1 Litre,896400080002,Dairy,PIECE,270.00,290.00,80,15
+National Chilli Garlic Sauce 500g,896400030001,Sauces,PIECE,310.00,340.00,40,8
+National Tomato Ketchup 500g,896400030002,Sauces,PIECE,290.00,320.00,35,8
+Shan Bombay Biryani Masala 50g,896400040001,Spices,PIECE,95.00,110.00,80,15
+Shan Korma Masala 50g,896400040002,Spices,PIECE,95.00,110.00,70,15
+National Salt 800g,896400040003,Spices,PIECE,50.00,60.00,90,20
+Surf Excel Washing Powder 1kg,896400050001,Detergents,PIECE,480.00,520.00,40,8
+Ariel Detergent Powder 1kg,896400050002,Detergents,PIECE,490.00,530.00,35,6
+Vim Dishwash Bar Large,896400050003,Cleaning,PIECE,110.00,125.00,60,12
+LU Prince Biscuits Half Roll,896400090001,Biscuits,PIECE,45.00,50.00,120,24
+Super Cream Biscuits 12s,896400090002,Biscuits,PIECE,45.00,50.00,100,20
+Sooper Normal Pack,896400090003,Biscuits,PIECE,45.00,50.00,110,20
+Rooh Afza 800ml Bottle,896400100001,Beverages,PIECE,410.00,450.00,50,10
+Jam-e-Shirin 800ml Bottle,896400100002,Beverages,PIECE,410.00,450.00,45,10
+Super Basmati Rice Premium,896400060001,Grains,KILOGRAM,290.00,330.00,150.000,25.000
+Daal Chana Fine,896400060002,Pulses,KILOGRAM,240.00,270.00,100.000,20.000
+Daal Masoor Special,896400060003,Pulses,KILOGRAM,280.00,310.00,80.000,15.000
+Sugar Pure White,896400070001,Sugar,KILOGRAM,140.00,155.00,300.000,50.000
+
