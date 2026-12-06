@@ -1,22 +1,107 @@
-# Grocery Shop Management
+# 🛒 Grocery Shop Management System
 
-A Java Windows desktop application for one grocery shop and one counter. Sales, purchases, stock, customer credit, supplier accounts, payments, returns and cash share one SQLite database. A custom linked-node Queue manages active inventory order.
+A Java-based Windows desktop application designed to manage the daily operations of a single grocery shop and one billing counter. The system integrates sales, purchases, inventory, customer credit, supplier accounts, payments, returns, and cash management through a centralized SQLite database.
 
-## Project status
+It also implements a custom linked-node Queue to manage active inventory order as part of its data structures coursework.
 
-Updated 4 November 2026. Version 0.2.1 includes working Billing, Stock, Purchases, Customers, Suppliers, Accounts, Reports, Notifications and Settings panels. It supports weight/count/pack conversion, batches and expiry, customer/supplier ledgers, partial payments, advances, returns, cash closing, saved bill drafts, statements, receipt printing/export, daily backup, validated restore and optional owner PIN access.
+## 📌 Project Overview
 
-The verification suite includes domain, database, migration, credential and real JavaFX-control workflows. See [Verification results](docs/VERIFICATION.md) for evidence and unverified external dependencies. AI requires a compatible provider and key. Monthly reminder preparation works locally; automatic WhatsApp/SMS delivery requires a provider/gateway that the owner does not currently have. Separate cashier permissions are not implemented.
+**Grocery Shop Management System** is designed to simplify grocery store operations by providing an integrated platform for managing products, billing, inventory, financial transactions, customer records, and supplier accounts.
 
-## Open the application
+The application uses JavaFX for its desktop interface and SQLite for persistent data storage.
 
-The current portable build is in `dist/0.2.1/GroceryShop`. Open `GroceryShop.exe` from that folder. The original `target/portable/GroceryShop` is an obsolete stock-only preview. Copy the complete current folder when moving the program; the Java runtime is included. No clean second-PC validation has been performed yet.
+## 🚀 Project Status
 
-Normal launches create/store data in `%LOCALAPPDATA%\GroceryShop\shop.db`. The development property `shop.dataDir` or application argument `--data-dir=...` overrides that directory. Schema migrations preserve earlier product records. Automated tests use isolated temporary databases. Copying the application does not transfer existing shop records; use Backup and Restore.
+**Current Version:** 0.2.1  
+**Last Updated:** 4 November 2026  
+**Platform:** Windows Desktop
 
-## Development
+Version 0.2.1 includes working modules for:
 
-Requires a compatible JDK (21 or newer); development has been verified with Temurin 25.0.2 on Windows 11 x64. Maven 3.9.11 is bootstrapped into `.tools` and dependencies into `.m2`; first use needs network access. These are development requirements, not target-PC requirements.
+- Billing
+- Stock Management
+- Purchases
+- Customer Management
+- Supplier Management
+- Accounts
+- Reports
+- Notifications
+- Settings
+
+### Key Capabilities
+
+- Weight, count, and pack unit conversions
+- Batch and expiry tracking
+- Customer and supplier ledgers
+- Partial payments and advance payments
+- Sales and purchase returns
+- Cash closing
+- Saved billing drafts
+- Account statements
+- Receipt printing and export
+- Daily database backups
+- Validated database restoration
+- Optional owner PIN access
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Java | Core application development |
+| JavaFX | Desktop user interface |
+| SQLite | Database management |
+| Maven | Dependency and build management |
+| Custom Linked-Node Queue | Inventory order management |
+| JUnit / Automated Tests | Application verification |
+
+## 📂 Application Structure
+
+```text
+GroceryShop/
+├── docs/
+│   ├── PRD.md
+│   ├── ARCHITECTURE.md
+│   ├── DATA_MODEL.md
+│   ├── WORKFLOWS.md
+│   ├── UI_UX.md
+│   ├── DESIGN_SYSTEM.md
+│   ├── TEST_PLAN.md
+│   ├── VERIFICATION.md
+│   ├── DEPLOYMENT.md
+│   └── USER_GUIDE.md
+├── dist/
+│   └── 0.2.1/
+│       └── GroceryShop/
+├── src/
+├── pom.xml
+├── mvnw.ps1
+├── run.ps1
+└── package.ps1
+```
+
+*This is an overview; the exact source folder structure may contain additional files.*
+
+## ▶️ Running the Application
+
+### Option 1: Portable Windows Application
+
+1. Navigate to `dist/0.2.1/GroceryShop`.
+2. Open `GroceryShop.exe`.
+3. The application includes its Java runtime.
+
+Copy the complete application folder when moving it to another Windows computer.
+
+**Note:** Clean second-PC validation has not yet been performed.
+
+### Option 2: Run from Source
+
+Development requirements:
+
+- JDK 21 or newer
+- Maven 3.9.11 (bootstrapped through the project)
+- Windows development environment
+
+Run the following PowerShell commands:
 
 ```powershell
 ./mvnw.ps1 test
@@ -25,43 +110,95 @@ Requires a compatible JDK (21 or newer); development has been verified with Temu
 ./package.ps1 -VerifyUI
 ```
 
-`package.ps1` runs the tests and creates the portable application image. An existing build is preserved; choose a different output name for another build, for example `./package.ps1 -OutputName GroceryShopPreview2`.
+## 💾 Database & Data Storage
 
-Sale/purchase drafts, including payment fields and selected account, are saved in SQLite. Product-form drafts are retained only for the running session. Notifications persist read/resolved state. Validate actual receipt/scanner hardware and reconcile opening stock/accounts before live use. The generated package contains no real shop database, API key or customer data.
+The application uses SQLite for persistent storage.
 
-The working title is temporary. The shop name will be configured during setup.
+Default database location:
 
-## Documentation
+```text
+%LOCALAPPDATA%\GroceryShop\shop.db
+```
 
-| Document | Purpose |
+The application supports:
+
+- Database schema migrations
+- Daily backups
+- Validated database restoration
+- Persistent transaction drafts
+- Customer and supplier account records
+
+Copying the application does not transfer existing shop records. Use the Backup and Restore functionality.
+
+## 🧪 Testing & Verification
+
+The verification suite includes:
+
+- Domain logic tests
+- Database tests
+- Migration tests
+- Credential tests
+- JavaFX control workflow tests
+
+For detailed evidence and known limitations, see [Verification Results](docs/VERIFICATION.md).
+
+## ⚠️ Current Limitations
+
+Transparency about unfinished and externally dependent features:
+
+- AI functionality requires a compatible provider and API key.
+- Automatic WhatsApp/SMS delivery requires an external provider or gateway.
+- Monthly reminder preparation works locally.
+- Separate cashier permissions are not implemented.
+- Receipt printers and scanner hardware require actual device validation.
+- Opening stock and account balances must be reconciled before live shop usage.
+- Clean second-PC deployment validation remains pending.
+
+## 📚 Documentation
+
+Detailed project documentation:
+
+| Document | Description |
 |---|---|
-| [Product requirements](docs/PRD.md) | Scope, requirements and acceptance conditions |
-| [Shop workflows](docs/WORKFLOWS.md) | Billing, credit, purchases, returns and closing |
-| [Architecture](docs/ARCHITECTURE.md) | Java application structure and integration boundaries |
-| [Data model](docs/DATA_MODEL.md) | Records, ledgers, units and consistency rules |
-| [UI and UX](docs/UI_UX.md) | Screen structure, navigation and interactions |
-| [Design system](docs/DESIGN_SYSTEM.md) | Burgundy light theme and reusable components |
-| [Interface language](docs/CONTENT_GUIDE.md) | Headings, buttons, messages and terminology |
-| [Reminders and notifications](docs/REMINDERS.md) | Monthly collection rules and delivery handling |
-| [AI integration](docs/AI_INTEGRATION.md) | API use, review, privacy and failure behavior |
-| [Queue requirements](docs/QUEUE_REQUIREMENTS.md) | Coursework implementation and demonstration |
-| [Deployment and operations](docs/DEPLOYMENT.md) | Portable distribution, hardware and backups |
-| [Verification plan](docs/TEST_PLAN.md) | Critical scenarios and release gates |
-| [Roadmap and status](docs/ROADMAP.md) | Milestones and remaining work |
-| [Decisions](docs/DECISIONS.md) | Confirmed choices, proposals and open questions |
-| [Change log](docs/CHANGELOG.md) | Changes to the agreed plan |
-| [Asset inventory](docs/ASSETS.md) | SVG sources and usage |
-| [Shop guide](docs/USER_GUIDE.md) | Daily use, setup, backup and external-service configuration |
-| [Verification results](docs/VERIFICATION.md) | Executed checks and limitations |
+| [Product Requirements](docs/PRD.md) | Project scope and requirements |
+| [Shop Workflows](docs/WORKFLOWS.md) | Billing, purchases, returns and closing |
+| [Architecture](docs/ARCHITECTURE.md) | Application architecture |
+| [Data Model](docs/DATA_MODEL.md) | Database structure and consistency |
+| [UI & UX](docs/UI_UX.md) | Interface design and navigation |
+| [Design System](docs/DESIGN_SYSTEM.md) | Theme and reusable components |
+| [Queue Requirements](docs/QUEUE_REQUIREMENTS.md) | Data structures implementation |
+| [Deployment Guide](docs/DEPLOYMENT.md) | Packaging and backup procedures |
+| [Verification Results](docs/VERIFICATION.md) | Test evidence and limitations |
+| [Roadmap](docs/ROADMAP.md) | Development milestones |
+| [User Guide](docs/USER_GUIDE.md) | Application usage and setup |
 
-## Working rules
+## 🔒 Security & Privacy
 
-Requirements belong in the PRD; other documents reference them rather than redefining them. Record a changed decision before implementing it. Keep roadmap status tied to evidence. Do not describe planned features as working features.
+- Do not commit API keys or credentials.
+- Do not upload real customer information.
+- Do not commit database or backup files.
+- Use synthetic records for screenshots and demonstrations.
 
-Do not place API keys, real customer information, database files, backup files or private invoices in source control. Use synthetic records for screenshots and academic demonstrations.
+## 🔮 Future Improvements
 
-The user authorized initial implementation on 4 November 2026. External messaging and scheduled jobs have not been configured. Later work follows the roadmap and its release gates.
+Potential improvements include:
 
-## Develop By
-Muhammad Rehan
+- Separate cashier permissions
+- External messaging integration
+- Further AI-assisted reporting
+- Additional deployment validation
+- Expanded hardware integration
+
+These are potential improvements, not claims of implemented functionality.
+
+## 👨‍💻 Developer
+
+**Muhammad Rehan**
+
+Software Engineering Student  
+Mehran University of Engineering & Technology (MUET), SZAB Campus
+
+---
+
+*Developed as a Java desktop application combining database management, software engineering practices, and data structures.*
 
