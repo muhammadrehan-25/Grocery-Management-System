@@ -61,3 +61,7 @@ Requirements belong in the PRD; other documents reference them rather than redef
 Do not place API keys, real customer information, database files, backup files or private invoices in source control. Use synthetic records for screenshots and academic demonstrations.
 
 The user authorized initial implementation on 4 November 2026. External messaging and scheduled jobs have not been configured. Later work follows the roadmap and its release gates.
+
+## Develop By
+Muhammad Rehan
+
